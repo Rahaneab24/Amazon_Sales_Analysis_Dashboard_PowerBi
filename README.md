@@ -1,8 +1,8 @@
 # Amazon Sales Analysis Dashboard| Power BI 
 
-An interactive Power BI dashboard that analyses orders, sales, payments and delivery performance.
 <img width="1325" height="742" alt="image" src="https://github.com/user-attachments/assets/4465661f-95cf-420e-bca0-666fa5d91686" />
 
+An interactive Power BI dashboard that analyses orders, sales, payments and delivery performance.
 
 ## Objective
 
