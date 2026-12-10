@@ -35,6 +35,4 @@ KPI cards, Line, donut, column, bar and funnel charts
 
 ## Tools use-
 Power BI Desktop
-Clone or download this repository.
-Open the .pbix file in Power BI Desktop.
-Use the slicers to filter the data.
+
